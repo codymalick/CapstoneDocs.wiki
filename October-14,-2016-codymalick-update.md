@@ -2,7 +2,7 @@ This is my first blog post of this exciting senior project. For detailed backgro
 ## Background
 
 I was approached by Matthew and invited onto the project. It is of great interest to me for a number of reasons:
-+ I am, objectively, a complete greenhorn when it comes to systems development. I often find the best way to learn is by finding a project, and grinding my nose against it for a time to learn.
++ I am, objectively, a complete greenhorn when it comes to infrastructure systems development. I often find the best way to learn is by finding a project, and grinding my nose against it for a time to learn.
 + There are few opportunities to work on something as bleeding edge as Ciao. There are even fewer opportunities to get work experience in developing software defined networks. Both of these opportunities appealed to me greatly.
 + I wanted to learn golang on my own time, and after finding out Ciao was in go, I could hardly refuse.
 
