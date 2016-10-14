@@ -8,9 +8,11 @@ I had the good fortune to work with some of the smartest people I've ever met. I
 
 ## Progress
 
-We have made some progress since being put on this project. A couple weeks ago we all traveled up to Hillsboro to meet with our clients, which turns out to include a couple Principal Engineers (PEs) who are miles more technical than us. During this meeting, one of the PEs was kind enough to spend an hour of his time explaining the more technical aspects of Ciao (I'm assuming I don't have to go into an explanation of our project here) and what they wanted us to do. Also during this meeting, we collaborated to write our problem statement due in this class.
+We have made some progress since being put on this project. A couple weeks ago we all traveled up to Hillsboro to meet with our clients, which turns out to include a couple Principal Engineers (PEs) who are miles more technical than us. During this meeting, one of the PEs was kind enough to spend an hour of his time explaining the more technical aspects of Ciao (I'm assuming I don't have to go into an explanation of our project here) and what they wanted us to do. Also during this meeting, we collaborated to write our problem statement due in this class. The next week we set up the hardware required to run Ciao in a cluster and began the process to register our hardware with the university so we could be granted IP addresses.
 
-The next week we set up the hardware required to run Ciao in a cluster. Since then we have been trying to jump through various hoops to get ethernet access on the hardware. This has been a continuing battle that we expect to be resolved soon.
+## Issues
+
+Since then we have been trying to jump through various hoops to get ethernet access on the hardware. This has been a continuing battle that we expect to be resolved soon. We need internet to use git, remote updates of Ciao and Clear Linux, and remote access to the cluster. We need *wired* internet because Clear Linux is a datacenter OS, and therefore does not even package the common wifi setup tools, such as `iw`, `wifi-menu`, `wpa-supplicant`, etc. 
 
 ## Next Steps
 
