@@ -17,3 +17,5 @@ Since then we have been trying to jump through various hoops to get ethernet acc
 ## Next Steps
 
 The next step is to install the Clear Linux OS on the five Intel NUCs in the cluster. Once that has been done we can set up Ciao and take initial measurements as a baseline. This baseline will be recorded so we can take further measurements once we implement our new networking mode using OVS.
+
+-- Matthew Johnson
