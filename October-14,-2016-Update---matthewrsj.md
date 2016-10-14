@@ -1,5 +1,3 @@
-# October 14, 2016
-
 This is the first update for our project, so it will cover more than a week's worth of progress. First, a little background about our relationship with our client and how this project came to be...
 
 ## Background
