@@ -2,4 +2,4 @@
 
 ## Contents
 
-[[Weekly Updates|Weekly-Updates]]
+- [[Weekly Updates|Weekly-Updates]]
