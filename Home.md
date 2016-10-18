@@ -3,4 +3,4 @@
 ## Contents
 
 - [[Weekly Updates|Weekly-Updates]]
-- [Commit Message Style|[Commit-message-style]]
+- [[Commit Message Style|[Commit-message-style]]
