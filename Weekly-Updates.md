@@ -3,9 +3,9 @@ Here you will find links to all our weekly updates.
 # Fall 2016
 
 ## Week 4
-
-- [[Matthew Johnson, October 21, 2016|October-21,-2016-matthewrsj-update]]
 - [[Cody Malick, October 21, 2016|October-21,-2016-codymalick-update]]
+- [[Matthew Johnson, October 21, 2016|October-21,-2016-matthewrsj-update]]
+
 
 ## Week 3
 
