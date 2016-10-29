@@ -5,6 +5,7 @@ Here you will find links to all our weekly updates.
 ## Week 5
 - [[Matthew Johnson, October 28, 2016|October-28,-2016-matthewrsj-update]]
 - [[Cody Malick, October 28, 2016|October-28,-2016-codymalick-update]]
+- [[Garrett Smith, October 28, 2016|October-28,-2016-smithgar-update]]
 
 ## Week 4
 - [[Cody Malick, October 21, 2016|October-21,-2016-codymalick-update]]
