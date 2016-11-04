@@ -1,4 +1,4 @@
-This week we wrapped up fixing the nextworking and submitted our requirements document.
+This week we wrapped up fixing the networking and submitted our requirements document.
 
 ## Progress
 This week we submitted our finalized and signed copy of the problem statement. With that out of the way, we switched gears into the requirements document. We've worked through a rough draft, and will be fleshing out the details over the weekend. The requirements document has been good to read through, even in it's current form. It's given me a little more insight into what exactly the project is, and how we're going to go about design and implementation. Overall, I'm glad we're doing one. 
