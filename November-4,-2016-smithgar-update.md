@@ -1,5 +1,5 @@
 ## Progress
-The final version of our requirements document has been signed and submitted. I think we are somewhat behind where we would like to be with setting up the project and starting the implementation, but the writing requirements of the class have kept us busy.
+The final version of our requirements document has been signed and submitted. I think we would like to be furhter along in setting up the project and starting the implementation, but the writing requirements of the class have kept us busy.
 
 ## Issues
 There haven't been any issues with the class or eachother. We are making progress.
