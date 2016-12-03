@@ -2,5 +2,5 @@
 
 ## Contents
 
-- [[Commit Message Style|Commit-message-style]]
 - [[Weekly Updates|Weekly-Updates]]
+- [[Ciao Commit Message Style|Commit-message-style]]
