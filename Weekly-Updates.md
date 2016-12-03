@@ -1,11 +1,12 @@
 Here you will find links to all our weekly updates.
 
+# Fall 2016
+
 ## Week 10
 - [[Matthew Johnson, December 2, 2016|December-2,-2016-matthewrsj-update]]
 - [[Cody Malick, December 2, 2016|December-2,-2016-codymalick-update]]
 - [[Garrett Smith, December 2, 2016|December-2,-2016-smithgar-update]]
 
-# Fall 2016
 ## Week 9
 - [[Matthew Johnson, November 25, 2016|November-25,-2016-matthewrsj-update]]
 - [[Cody Malick, November 25, 2016|November-25,-2016-codymalick-update]]
