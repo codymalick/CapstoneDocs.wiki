@@ -1,5 +1,12 @@
 Here you will find links to all our weekly updates.
 
+# Winter 2017
+
+## Week 1
+- [[Matthew Johnson, January 13, 2017|January-13,-2017-matthewrsj-update]]
+- [[Cody Malick, January 13, 2017|January-13,-2017-codymalick-update]]
+- [[Garrett Smith, January 13, 2017|January-13,-2017-smithgar-update]]
+
 # Fall 2016
 
 ## Week 10
