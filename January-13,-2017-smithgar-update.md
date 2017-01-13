@@ -2,12 +2,13 @@
 I got my dev accounts set up on the NUCs. We met up and worked on getting Ciao set up.
 
 # Issues
-We are unable to fetch remote docker images from docker.io because of a certificate error. For example, trying to fetch the Alpine image results in the following error:
+We are unable to fetch remote docker images from docker.io because of a certificate error. For example, trying to fetch the Cio setup image results in the following error:
 ```
-garrett@fw-dear205-ciao-nuc0 ~ $ docker pull alpine
+garrett@fw-dear205-ciao-nuc0 ~ $ docker pull clearlinux/ciao-deploy
 Using default tag: latest
-Pulling repository docker.io/library/alpine
-Error while pulling image: Get https://index.docker.io/v1/repositories/library/alpine/images: x509: certificate signed by unknown authority
+Pulling repository docker.io/clearlinux/ciao-deploy
+Error while pulling image: Get https://index.docker.io/v1/repositories/clearlinux/ciao-deploy/images: x509: certificate signed by unknown authority
+
 ```
 
 At the time of writing this `swupd` reports our software is up to date.
