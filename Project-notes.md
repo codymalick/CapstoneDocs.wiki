@@ -1,4 +1,29 @@
-# Build notes
+## OVS
+# General Steps for creating a bridge
+1. Create an isolated bridge for VM connectivity
+    ovs-vsctl add-br <bridge-name>
+
+<bridge-name> is only for human consumption. There are no restrictions on the name
+
+2. Create a GRE tunnel endpoint on each hypervisor
+    ovs-vsctl add-port <bridge-name> <endpoint-name> -- set interface <endpoint-name> type=internal
+
+<endpoint-name> is also purely for ease of human use. Once the internal interface is established, assign it with an IP address using 'ifconfig' or 'ip'. Example:
+    ifconfig <endpoint-name> 192.168.200.20 netmask 255.255.255.0
+
+IP address and netmask should correspond to our environment. One important note: don’t use the same subnet as you’ve assigned to other interfaces on the hypervisor, or else you can’t control that the GRE tunnel will originate (or terminate) on the interface you specify. This is because the Linux routing table on the hypervisor will control how the traffic is routed.
+
+Repeat this process on the necessary nodes.
+
+3. Add a GRE interface and establish the GRE tunnel
+    ovs-vsctl add-port <bridge-name> <tunnel-name> -- set interface <tunnel-name> type=gre options:remote_ip=<destination-ip>
+
+References:
+- http://blog.scottlowe.org/2013/05/07/using-gre-tunnels-with-open-vswitch/
+- http://blog.scottlowe.org/2012/11/07/using-vlans-with-ovs-and-libvirt/
+
+
+## Build notes
 When building use the following command:
 
     go get -u -v github.com/01org/ciao/...
