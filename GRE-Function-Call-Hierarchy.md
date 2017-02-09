@@ -3,7 +3,6 @@ Here is a rough tree of the required calling functions we need to implement for 
    * \<line-number\> : \<calling-function\> : \<note-on-change\>
 
 ***
-- 
 - ciao-launcher/network.go
    * 60 : `initNetworkPhase1()` : set mode
    * 68 : `initNetworkPhase1()` : `cn.Init()` is called, `cn.Init()`, line 275 in networking/libsnnet/cn.go
