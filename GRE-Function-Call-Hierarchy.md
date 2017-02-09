@@ -13,3 +13,6 @@ Here is a rough tree of the required calling functions we need to implement for 
    * 987 : `createAndEnableBridge()` : `gre.connect()` calls ovs
    * 990 : `createAndEnableBridge()` : `gre.createBridge(ovs)`
    * Quick note, `cn.bridgeMap[]` is tracking all current bridges. May be important later
+
+- networking/libsnnet/vnic.go
+   * 283 : `Attach()` : calls `dev.(*Bridge)` which attaches an interface. It is unclear to me how this function call works
