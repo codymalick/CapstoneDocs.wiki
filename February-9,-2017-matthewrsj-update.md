@@ -1,0 +1,8 @@
+# Progress
+We have a schedule we are following, and our current goal was to complete the OVS module by today. Although we have a module written, we are unable to get it to integrate properly with the rest of Ciao. The testing environment we are using is ciao-down, the single-vm setup for Ciao. I think we are misunderstanding some things in the calling hierarchy. I plan to work on it this weekend and communicate our issues to our client early next week. I'm attempting to set up a bridge with OVS as well as the GRE tunnel - which may not be strictly necessary. I thought it would make it easier.
+
+# Issues
+As far as the physical cluster goes, we realized that the OSU network will not lease IP addresses unless the MAC address is registered with the University. Since Ciao uses the network's DHCP server to assign IP addresses to the nodes this is a big issue. Garrett has been setting up the physical cluster with a DHCP server running on the switch, with only our deployment NUC connected to the internet. He has been running into issues setting up the Keystone server once he took our controller NUC off the internet. He was trying to modify ansible tasks to get around the issue when I left campus today. If he isn't able to get this to work we will probably ask the university for a subnet we can run a non-MAC-locked DHCP server on, but Garrett has worked in OSU IT before and said we are unlikely to get permission for that. The number of errors the OSU network has generated for us has been a little frustrating.
+
+# Next Steps
+I'll continue working on integrating the module. If I have no luck I'll work with the client next week to see what we are doing wrong.
