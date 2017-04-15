@@ -12,4 +12,8 @@ Right now the main issue is a failure to connect the OVS bridge to the VNIC. The
 2017-04-13T19:05:22.712Z|00016|netdev_linux|WARN|br_292563a7b4154e4482b8236b3f519783_172.16.0.024_8b8d08ab-6080-41b1-bf8d-f94316a5ad99_198.51.100.76: obtaining netdev stats via vport failed (Invalid argument)
 ```
 
+Then I see a lot of `file not found` errors with the bridge name as the file name.
+
 # Next Steps
+
+Obviously, the next step is to figure out what the heck is going on with OVS here. We will also complete the poster and submit it Monday.
