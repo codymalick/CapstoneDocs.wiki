@@ -10,7 +10,6 @@ Right now the main issue is a failure to connect the OVS bridge to the VNIC. The
 
 ```bash
 2017-04-13T19:05:22.712Z|00016|netdev_linux|WARN|br_292563a7b4154e4482b8236b3f519783_172.16.0.024_8b8d08ab-6080-41b1-bf8d-f94316a5ad99_198.51.100.76: obtaining netdev stats via vport failed (Invalid argument)
-# Next Steps
-This weekend and this coming week, we're working on getting our poster draft sent off to Intel and Kevin. We'll also be working getting the networking issue evaluated. Overall, a good week.
+```
 
-Cody
+# Next Steps
