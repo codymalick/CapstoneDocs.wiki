@@ -1,5 +1,10 @@
 Here you will find links to all our weekly updates.
 # Spring 2017
+## Week 4
+- [[Matthew Johnson, April 28, 2017|April-28,-2017-matthewrsj-update]]
+- [[Cody Malick, April 28, 2017|April-28,-2017-codymalick-update]]
+- [[Garrett Smith, April 28, 2017|April-28,-2017-smithgar-update]]
+
 ## Week 3
 - [[Matthew Johnson, April 21, 2017|April-21,-2017-matthewrsj-update]]
 - [[Cody Malick, April 21, 2017|April-21,-2017-codymalick-update]]
