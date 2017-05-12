@@ -1,6 +1,6 @@
 Here you will find links to all our weekly updates.
 # Spring 2017
-## Week 5
+## Week 6
 - [[Matthew Johnson, May 12, 2017|May-12,-2017-matthewrsj-update]]
 - [[Cody Malick, May 12, 2017|May-12,-2017-codymalick-update]]
 - [[Garrett Smith, May 12, 2017|May-12,-2017-smithgar-update]]
