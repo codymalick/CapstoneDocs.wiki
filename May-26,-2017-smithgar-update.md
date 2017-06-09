@@ -33,7 +33,9 @@ I would have spent a lot more time on some of the code I wrote without his help.
 He also has ruthless time management skills. He did an amazing job of keeping track of all of the due dates, and making sure we were on track.
 
 ### If you were the client for this project, would you be satisfied with the work done?
-
+Yes, we had some big scope changes, but those were communicated with
+our client. Getting Open vSwitch integrated into Ciao was the biggest
+part of the project and we were largely successful at that.
 ### If your project were to be continued next year, what do you think needs to be working on?
 We aimed for proof of concept and functionality first which means that there are a few places our code could be cleaned up. Some of the code we wrote is for lack of a better term, hacky. We are interacting with Open vSwitch using exec and the the OVS cli tools. That could be cleaned up and refactored.
 
